@@ -20,11 +20,7 @@ fileConfig(config.config_file_name)
 
 target_metadata = metadata
 
-DATABASE_URL = (
-    f"postgresql://{settings.database_user}:{settings.database_password}@{settings.database_host}:{settings.database_port}/{settings.database_name}"
-)
-
-config.set_main_option("sqlalchemy.url", DATABASE_URL)
+config.set_main_option("sqlalchemy.url", settings.sqlalchemy_url)
 
 
 def run_migrations_offline() -> None:
