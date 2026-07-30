@@ -1,0 +1,40 @@
+# Source-control and local tooling
+.git/
+.github/
+.vscode/
+.idea/
+.agents/
+.codex/
+
+# Secrets and local environment files
+.env
+.env.*
+
+# Python bytecode, caches, and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+ENV/
+
+# Test and coverage artifacts
+/tests/
+.coverage
+coverage.xml
+htmlcov/
+
+# Build artifacts, logs, and local databases
+build/
+dist/
+*.egg-info/
+*.log
+*.sqlite3
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
